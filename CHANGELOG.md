@@ -1,3 +1,21 @@
+## v0.3.10 2026-12-12
+
+### Added
+
+- load player configuration from external JSON and improve player initialization
+
+### Changed
+
+- Merge pull request #217 from taj54/main
+- Merge pull request #216 from taj54/main
+- Merge pull request #215 from taj54/main
+- Refactor test assertions for clarity and consistency
+- Simplify npm publish step in release workflow
+
+### Fixed
+
+- update image and video URLs in README and example HTML
+
 ## v0.3.9 2026-12-08
 
 ### Changed
